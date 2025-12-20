@@ -83,5 +83,5 @@ interpreted as causal inference.
 
 ## Author
 
-**[Your Name]**  
+**Archit Sharma**  
 Aspiring Machine Learning Engineer / Data Scientist
